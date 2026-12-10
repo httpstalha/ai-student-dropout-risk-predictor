@@ -1,0 +1,62 @@
+"""Shared example student profiles for the test suite."""
+
+LOW_RISK_PROFILE = {
+    "age": 20,
+    "study_level": "university",
+    "institution_type": "public",
+    "attendance_pct": 95.0,
+    "current_gpa": 3.7,
+    "gpa_trend": 0.25,
+    "failed_subjects": 0,
+    "repeated_terms": 0,
+    "fee_delay_days": 0,
+    "scholarship": True,
+    "commute_km": 3.0,
+    "part_time_hours_week": 0.0,
+    "lms_logins_week": 18,
+    "assignments_submitted_pct": 99.0,
+    "extracurricular": True,
+    "hostel_resident": False,
+    "family_support_score": 5,
+}
+
+HIGH_RISK_PROFILE = {
+    "age": 22,
+    "study_level": "university",
+    "institution_type": "private",
+    "attendance_pct": 42.0,
+    "current_gpa": 1.5,
+    "gpa_trend": -0.7,
+    "failed_subjects": 4,
+    "repeated_terms": 2,
+    "fee_delay_days": 90,
+    "scholarship": False,
+    "commute_km": 38.0,
+    "part_time_hours_week": 32.0,
+    "lms_logins_week": 1,
+    "assignments_submitted_pct": 35.0,
+    "extracurricular": False,
+    "hostel_resident": False,
+    "family_support_score": 1,
+}
+
+# Otherwise-typical student whose only red flag is a long fee delay.
+FEE_DELAY_PROFILE = {
+    "age": 20,
+    "study_level": "college",
+    "institution_type": "private",
+    "attendance_pct": 80.0,
+    "current_gpa": 2.8,
+    "gpa_trend": 0.0,
+    "failed_subjects": 0,
+    "repeated_terms": 0,
+    "fee_delay_days": 150,
+    "scholarship": False,
+    "commute_km": 8.0,
+    "part_time_hours_week": 5.0,
+    "lms_logins_week": 9,
+    "assignments_submitted_pct": 75.0,
+    "extracurricular": True,
+    "hostel_resident": False,
+    "family_support_score": 3,
+}
